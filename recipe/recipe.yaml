@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "5.2.0"
+  version: "5.3.0"
 
 package:
   name: brevo-python
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/b/brevo-python/brevo_python-${{ version }}.tar.gz
-    sha256: ceef49a5b19945363dd84e07e09d93081df5e45c68c75e59883d45b2a9c887a0
+    sha256: 44024db58bb0ef225a8b2fdaa20d94a745d54a5b9e678ad152a426731b11e82b
 
 build:
   number: 0
