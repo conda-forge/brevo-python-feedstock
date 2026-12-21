@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "5.3.0"
+  version: "5.4.0"
 
 package:
   name: brevo-python
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/b/brevo-python/brevo_python-${{ version }}.tar.gz
-    sha256: 44024db58bb0ef225a8b2fdaa20d94a745d54a5b9e678ad152a426731b11e82b
+    sha256: 19a2b354c65b8b3c861167e07055b18a294905a4057294ab297b2613832dd424
 
 build:
   number: 0
@@ -24,11 +24,10 @@ requirements:
     - poetry-core
   run:
     - python >=${{ python_min }}
-    - httpx
-    - pydantic
-    - pydantic-core
-    - typing_extensions
-
+    - httpx >=0.21.2
+    - pydantic >=1.9.2
+    - pydantic-core >=2.18.2,<3.0.0
+    - typing_extensions >=4.0.0
 tests:
   - python:
       imports:
